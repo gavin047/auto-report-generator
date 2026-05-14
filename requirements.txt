@@ -1,0 +1,10 @@
+pandas
+openpyxl
+matplotlib
+seaborn
+plotly
+kaleido
+jinja2
+weasyprint
+python-dotenv
+requests

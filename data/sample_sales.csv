@@ -1,0 +1,7 @@
+Date,Product,Category,Quantity,Unit_Price,Total_Sales,Region
+2025-01-01,Laptop,Electronics,5,1200,6000,North
+2025-01-05,Mouse,Accessories,50,25,1250,South
+2025-01-10,Keyboard,Accessories,30,45,1350,East
+2025-01-15,Monitor,Electronics,8,350,2800,West
+2025-01-20,Headphones,Accessories,40,80,3200,North
+2025-02-01,Laptop,Electronics,7,1150,8050,South
